@@ -1,0 +1,53 @@
+.selectRoute, .route, .text {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.selectRoute {  
+    gap: 17px;
+    padding: 17px 10px;   
+
+}
+
+.route{
+     background-color: #f0f0f0;
+     border-radius: 5px;
+   
+}
+
+.route-button {    
+    height: 55px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: larger;
+    color: #f0f0f0;
+    background-color: #71c598;
+    border: 5px solid #f0f0f0;
+     
+}
+
+.text{
+    gap:5px;
+    padding: 5px;   
+}
+
+.text-header{
+    align-items: center;
+
+}
+
+.text-image{
+    width: 100%;
+    object-fit: contain;
+    
+}
+
+.describe {  
+    -webkit-hyphens: auto; /* 1. Префикс для Safari */
+    -moz-hyphens: auto;    /* 2. Префикс для старых версий Firefox (можно оставить для надежности) */
+    hyphens: auto;         /* 3. Стандартное свойство — ВСЕГДА В КОНЦЕ */
+    text-align: justify;   /* 4. Выравнивание по ширине */
+}
+
+

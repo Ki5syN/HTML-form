@@ -1,0 +1,28 @@
+<div class="shoppingList-box">
+    <h2 >Список покупок </h2>
+    <button class="addItem"> </button>   
+    <ul class = shoppingList-list> <!-- // динмически рисуется через js -->
+        <li class="list-item">
+            <div class="item-info">
+                <span class="namePosition" >Meijr</span>
+                <span class="price"> 2000</span>
+            </div>
+            <div class= "btn-box">
+            <button class="shoppingList-btn edit"></button>
+            <button class="shoppingList-btn delete"></button>
+            </div>
+        </li>
+    </ul>
+    <div class="shoppingList-popup hidden"> <!-- // динмически рисуется через js -->
+        <form action="" class="popup formPopup" novalidate>
+            <label for="name">Название</label>
+            <input type="text" name = "product" class="popup name" id ="name" required>
+            <label for="name">Цена</label>
+            <input type="text" name = "price" class="popup price" id ="price" pattern="[0-9]+" required> 
+            <div class="shoppingList-btn-box">
+                <button class ="popup-btn"> Сохранить </button>
+                <button class ="popup-btn cancel" type="button">Отменить</button>
+            </div>
+        </form>               
+    </div>
+</div>

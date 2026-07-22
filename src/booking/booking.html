@@ -1,0 +1,49 @@
+<form action="" class="formBooking" id = "form" novalidate>
+    <div class="fromBox form-contol">
+        <label for="from " class ="form-text"> Откуда</label>
+        <input type="text" name="fromDirection" id="from" class="direction from" required>
+    </div>
+    <button type ="button" class="btn-reverse"></button>
+    <div class="toBox form-contol">
+        <label for="to" class ="form-text">Куда</label>
+        <input type="text" name="toDirection" id="to" class="direction to" required>  
+    </div>
+    <h3 class="headerFormPass form-text" >Укажите количество пассажиров</h3> 
+    <div class="quantityContainer adults form-contol">
+        <label for="number"  class ="form-text" >Взрослые </label>    
+        <button type ="button" class="minusBtn">−</button>
+        <input type="number" name="adults" id="numberAdl" class="number" value="1" min="1" max="99">
+        <button type ="button" class= "plusBtn" > + </button> 
+    </div>
+     <div class="quantityContainer children">
+        <label for="children" class ="form-text">Дети до 14 лет </label>           
+        <button type ="button" class="minusBtn">−</button>
+        <input type="number" class="number" value="0" min="0" max="99" >
+        <button type ="button" class="plusBtn">+</button>    
+    </div > 
+    <div class = "transport">                     
+     <label for="classSelect" class ="form-text">Вид транспорта:</label>
+        <select id="classSelect" class="transport-select">
+            <option value="air">Самолет</option>
+            <option value="train">Поезд</option>
+            <option value="bus">Автобус</option>
+        </select> 
+     </div> 
+     <div class="checkbox-box">  
+        <span  class ="form-text">Туда и обратно</span>     
+        <div class="checkbox">
+            <svg class="checkbox-icon hidden" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="37" height="37" viewBox="0 0 48 48">
+            <linearGradient id="HoiJCu43QtshzIrYCxOfCa_VFaz7MkjAiu0_gr1" x1="21.241" x2="3.541" y1="39.241" y2="21.541" gradientUnits="userSpaceOnUse"><stop offset=".108" stop-color="#0d7044"></stop><stop offset=".433" stop-color="#11945a"></stop></linearGradient><path fill="url(#HoiJCu43QtshzIrYCxOfCa_VFaz7MkjAiu0_gr1)" d="M16.599,41.42L1.58,26.401c-0.774-0.774-0.774-2.028,0-2.802l4.019-4.019	c0.774-0.774,2.028-0.774,2.802,0L23.42,34.599c0.774,0.774,0.774,2.028,0,2.802l-4.019,4.019	C18.627,42.193,17.373,42.193,16.599,41.42z"></path><linearGradient id="HoiJCu43QtshzIrYCxOfCb_VFaz7MkjAiu0_gr2" x1="-15.77" x2="26.403" y1="43.228" y2="43.228" gradientTransform="rotate(134.999 21.287 38.873)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2ac782"></stop><stop offset="1" stop-color="#21b876"></stop></linearGradient><path fill="url(#HoiJCu43QtshzIrYCxOfCb_VFaz7MkjAiu0_gr2)" d="M12.58,34.599L39.599,7.58c0.774-0.774,2.028-0.774,2.802,0l4.019,4.019	c0.774,0.774,0.774,2.028,0,2.802L19.401,41.42c-0.774,0.774-2.028,0.774-2.802,0l-4.019-4.019	C11.807,36.627,11.807,35.373,12.58,34.599z"></path>
+        </svg>
+        </div>         
+     </div>                  
+     <div class = "data-to form-contol">
+        <label for="date-departure" class ="form-text">Дата</label>
+       <input type="text" name="data-to" id="date-departure" class=" data" required> 
+    </div>
+    <div class = "data-revers hidden">
+       <label for="return-data"  class ="form-text">Обратно </label>
+       <input type="text" name="data-revers" id="return-data" class=" data returnData"> <!-- // дата обратно  -->
+    </div>
+    <button class="btn-booking">Забронировать </button>
+</form>

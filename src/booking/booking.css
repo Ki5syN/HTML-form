@@ -1,0 +1,115 @@
+
+.formBooking{
+    padding: 5%;
+   display: grid;
+   grid-template-columns: 45% 3% 45%;   
+   align-items: end;
+   gap: 15px;
+   grid-template-areas:
+    "from from reverse "
+    "to to . "
+    "header header header "
+    "adults . children "
+    "transport transport ." 
+    "data-to data-to checkbox "
+    "data-revers data-revers .  "    
+    "btn-booking btn-booking .";
+}
+
+.direction, .number, .data, .transport-select  {
+    margin-top: 10px;
+    max-width: 100%;  
+}
+
+.form-control {
+    position: relative;   
+}
+
+.form-text{
+    color: #f7f6f6
+}
+
+.number{   
+    width: 200px;
+    color: #000000;
+    text-align: center;
+    
+}
+
+.fromBox{ grid-area: from; }
+.btn-reverse { 
+    grid-area: reverse; 
+    aspect-ratio: 1;
+    width: 37px;
+    margin-left: 10px;
+    background: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciICB2aWV3Qm94PSIwIDAgMTIwIDEyMCIgd2lkdGg9IjEyMHB4IiBoZWlnaHQ9IjEyMHB4IiBiYXNlUHJvZmlsZT0iYmFzaWMiPjxwYXRoIGQ9Ik05Mi44MTUsMzMuMzAxTDk3LjExNiwyOWwtMjEuMjE0LTMuNTM2bDMuNTM2LDIxLjIxNGw2LjMyNi02LjMyNiBDOTEuNDkyLDQ2LjU4NSw5NSw1NC44ODgsOTUsNjQuMDAyYzAsMTkuMjk5LTE1LjcwMSwzNS0zNSwzNWMtMi4zNDcsMC00LjY0LTAuMjM2LTYuODU5LTAuNjc5bDEuNzMsMTAuMzc4IGMxLjY4NSwwLjE5MiwzLjM5NCwwLjMwMSw1LjEyOSwwLjMwMWMyNC44MTMsMCw0NS0yMC4xODcsNDUtNDVDMTA1LDUyLjEzMSwxMDAuMzU0LDQxLjM0Niw5Mi44MTUsMzMuMzAxeiIgb3BhY2l0eT0iLjM1Ii8+PHBhdGggZD0iTTYwLDI5LjAwMmMyLjMyNiwwLDQuNTk4LDAuMjMzLDYuNzk4LDAuNjY4bC0xLjcyOS0xMC4zNzVjLTEuNjY1LTAuMTg4LTMuMzU0LTAuMjkzLTUuMDY5LTAuMjkzIGMtMjQuODEzLDAtNDUsMjAuMTg3LTQ1LDQ1YzAsMTIuNDM2LDUuMDg5LDIzLjY5LDEzLjI3MywzMS44NDFsNy4wNTktNy4wNTlDMjguOTYsODIuNDQyLDI1LDczLjY4LDI1LDY0LjAwMiBDMjUsNDQuNzAzLDQwLjcwMSwyOS4wMDIsNjAsMjkuMDAyeiIgb3BhY2l0eT0iLjM1Ii8+PHBvbHlnb24gcG9pbnRzPSIyMi44NjYsMTAxLjI1IDQ0LjA4LDEwNC43ODUgNDAuNTQ0LDgzLjU3MSIgb3BhY2l0eT0iLjM1Ii8+PHBhdGggZmlsbD0iIzAwOGQwMCIgZD0iTTYwLDI1LjAwMmMyLjMyNiwwLDQuNTk4LDAuMjMzLDYuNzk4LDAuNjY4bC0xLjcyOS0xMC4zNzVjLTEuNjY1LTAuMTg4LTMuMzU0LTAuMjkzLTUuMDY5LTAuMjkzIGMtMjQuODEzLDAtNDUsMjAuMTg3LTQ1LDQ1YzAsMTIuNDM2LDUuMDg5LDIzLjY5LDEzLjI3MywzMS44NDFsNy4wNTktNy4wNTlDMjguOTYsNzguNDQyLDI1LDY5LjY4LDI1LDYwLjAwMiBDMjUsNDAuNzAzLDQwLjcwMSwyNS4wMDIsNjAsMjUuMDAyeiIvPjxwb2x5Z29uIGZpbGw9IiM0NGJmMDAiIHBvaW50cz0iMjIuODY2LDk3LjI1IDQ0LjA4LDEwMC43ODUgNDAuNTQ0LDc5LjU3MSIvPjxwYXRoIGZpbGw9IiMwMDhkMDAiIGQ9Ik05MS44NCwyOC4yNzZsLTcuMDUxLDcuMDUxQzkxLjA5NCw0MS42NTksOTUsNTAuMzgxLDk1LDYwLjAwMmMwLDE5LjI5OS0xNS43MDEsMzUtMzUsMzUgYy0yLjM0NywwLTQuNjQtMC4yMzYtNi44NTktMC42NzlsMS43MywxMC4zNzhjMS42ODUsMC4xOTIsMy4zOTQsMC4zMDEsNS4xMjksMC4zMDFjMjQuODEzLDAsNDUtMjAuMTg3LDQ1LTQ1IEMxMDUsNDcuNjIzLDk5Ljk1NywzNi40MTcsOTEuODQsMjguMjc2eiIvPjxwb2x5Z29uIGZpbGw9IiM0NGJmMDAiIHBvaW50cz0iOTcuMTE2LDIzIDc1LjkwMSwxOS40NjQgNzkuNDM3LDQwLjY3OCIvPjwvc3ZnPg==') 50% 50% no-repeat;
+    background-size: 100%; 
+}
+
+
+
+.toBox{ grid-area: to; }
+.headerFormPass { grid-area: header; }
+.adults { grid-area: adults;}
+.children { grid-area: children; }
+
+.quantityContainer {
+    position: relative;
+}
+
+.minusBtn, .plusBtn  {
+    line-height: 1.3;
+    width: 30px;
+    aspect-ratio: 1;
+}
+.minusBtn {
+    position: absolute;
+    top:30px;
+    left:1.5px;     
+}
+
+.plusBtn {
+    position: absolute;
+    top:30px;
+    right:1.5px;  
+}
+
+.transport { grid-area: transport; }
+
+.checkbox-box{
+     grid-area: checkbox;   
+     display: flex;  
+     flex-direction: column;
+     align-items: center;
+}
+
+.checkbox { 
+    margin-top: 12px;
+    display: flex;  
+    width: 47px;
+    aspect-ratio: 1;
+
+    border: 5px solid #f7f6f6;
+    border-radius: 10px;
+        
+}
+
+
+.checkbox-icon {
+    width: 27px;
+    height: 27px;
+}
+
+
+.data-to  { grid-area: data-to; }
+.data{
+    max-width: 100%;
+}
+.data-revers  { grid-area: data-revers; }
+.btn-booking { grid-area: btn-booking; }
+
+
+
+
+
+
